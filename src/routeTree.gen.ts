@@ -9,49 +9,22 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as IndexRouteImport } from './routes/index'
-import { Route as SlugRouteImport } from './routes/$slug'
-import { Route as AppsreRouteImport } from './routes/appsre'
-import { Route as AppsreObrigadoRouteImport } from './routes/appsre-obrigado'
-import { Route as JornadaDeHonraRouteImport } from './routes/jornada-de-honra'
-import { Route as PoliticaDePrivacidadeRouteImport } from './routes/politica-de-privacidade'
-import { Route as RessignificaAppSellRouteImport } from './routes/ressignifica-app-sell'
-import { Route as RessignificaAppSellPieRouteImport } from './routes/ressignifica-app-sell-pie'
 import { Route as TermosDeUsoRouteImport } from './routes/termos-de-uso'
+import { Route as RessignificaAppSellPieRouteImport } from './routes/ressignifica-app-sell-pie'
+import { Route as RessignificaAppSellRouteImport } from './routes/ressignifica-app-sell'
+import { Route as PoliticaDePrivacidadeRouteImport } from './routes/politica-de-privacidade'
+import { Route as JornadaDeHonraRouteImport } from './routes/jornada-de-honra'
+import { Route as AppsreObrigadoRouteImport } from './routes/appsre-obrigado'
+import { Route as AppsreRouteImport } from './routes/appsre'
+import { Route as R70FrasesRouteImport } from './routes/70-frases'
+import { Route as SlugRouteImport } from './routes/$slug'
+import { Route as IndexRouteImport } from './routes/index'
+import { Route as R70FrasesIndexRouteImport } from './routes/70-frases.index'
+import { Route as R70FrasesObrigadoRouteImport } from './routes/70-frases.obrigado'
 
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SlugRoute = SlugRouteImport.update({
-  id: '/$slug',
-  path: '/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AppsreRoute = AppsreRouteImport.update({
-  id: '/appsre',
-  path: '/appsre',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AppsreObrigadoRoute = AppsreObrigadoRouteImport.update({
-  id: '/appsre-obrigado',
-  path: '/appsre-obrigado',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const JornadaDeHonraRoute = JornadaDeHonraRouteImport.update({
-  id: '/jornada-de-honra',
-  path: '/jornada-de-honra',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PoliticaDePrivacidadeRoute = PoliticaDePrivacidadeRouteImport.update({
-  id: '/politica-de-privacidade',
-  path: '/politica-de-privacidade',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const RessignificaAppSellRoute = RessignificaAppSellRouteImport.update({
-  id: '/ressignifica-app-sell',
-  path: '/ressignifica-app-sell',
+const TermosDeUsoRoute = TermosDeUsoRouteImport.update({
+  id: '/termos-de-uso',
+  path: '/termos-de-uso',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RessignificaAppSellPieRoute = RessignificaAppSellPieRouteImport.update({
@@ -59,15 +32,61 @@ const RessignificaAppSellPieRoute = RessignificaAppSellPieRouteImport.update({
   path: '/ressignifica-app-sell-pie',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TermosDeUsoRoute = TermosDeUsoRouteImport.update({
-  id: '/termos-de-uso',
-  path: '/termos-de-uso',
+const RessignificaAppSellRoute = RessignificaAppSellRouteImport.update({
+  id: '/ressignifica-app-sell',
+  path: '/ressignifica-app-sell',
   getParentRoute: () => rootRouteImport,
+} as any)
+const PoliticaDePrivacidadeRoute = PoliticaDePrivacidadeRouteImport.update({
+  id: '/politica-de-privacidade',
+  path: '/politica-de-privacidade',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JornadaDeHonraRoute = JornadaDeHonraRouteImport.update({
+  id: '/jornada-de-honra',
+  path: '/jornada-de-honra',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AppsreObrigadoRoute = AppsreObrigadoRouteImport.update({
+  id: '/appsre-obrigado',
+  path: '/appsre-obrigado',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AppsreRoute = AppsreRouteImport.update({
+  id: '/appsre',
+  path: '/appsre',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R70FrasesRoute = R70FrasesRouteImport.update({
+  id: '/70-frases',
+  path: '/70-frases',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SlugRoute = SlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R70FrasesIndexRoute = R70FrasesIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => R70FrasesRoute,
+} as any)
+const R70FrasesObrigadoRoute = R70FrasesObrigadoRouteImport.update({
+  id: '/obrigado',
+  path: '/obrigado',
+  getParentRoute: () => R70FrasesRoute,
 } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/$slug': typeof SlugRoute
+  '/70-frases': typeof R70FrasesRouteWithChildren
   '/appsre': typeof AppsreRoute
   '/appsre-obrigado': typeof AppsreObrigadoRoute
   '/jornada-de-honra': typeof JornadaDeHonraRoute
@@ -75,6 +94,8 @@ export interface FileRoutesByFullPath {
   '/ressignifica-app-sell': typeof RessignificaAppSellRoute
   '/ressignifica-app-sell-pie': typeof RessignificaAppSellPieRoute
   '/termos-de-uso': typeof TermosDeUsoRoute
+  '/70-frases/obrigado': typeof R70FrasesObrigadoRoute
+  '/70-frases/': typeof R70FrasesIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -86,11 +107,14 @@ export interface FileRoutesByTo {
   '/ressignifica-app-sell': typeof RessignificaAppSellRoute
   '/ressignifica-app-sell-pie': typeof RessignificaAppSellPieRoute
   '/termos-de-uso': typeof TermosDeUsoRoute
+  '/70-frases/obrigado': typeof R70FrasesObrigadoRoute
+  '/70-frases': typeof R70FrasesIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/$slug': typeof SlugRoute
+  '/70-frases': typeof R70FrasesRouteWithChildren
   '/appsre': typeof AppsreRoute
   '/appsre-obrigado': typeof AppsreObrigadoRoute
   '/jornada-de-honra': typeof JornadaDeHonraRoute
@@ -98,12 +122,15 @@ export interface FileRoutesById {
   '/ressignifica-app-sell': typeof RessignificaAppSellRoute
   '/ressignifica-app-sell-pie': typeof RessignificaAppSellPieRoute
   '/termos-de-uso': typeof TermosDeUsoRoute
+  '/70-frases/obrigado': typeof R70FrasesObrigadoRoute
+  '/70-frases/': typeof R70FrasesIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
     | '/$slug'
+    | '/70-frases'
     | '/appsre'
     | '/appsre-obrigado'
     | '/jornada-de-honra'
@@ -111,6 +138,8 @@ export interface FileRouteTypes {
     | '/ressignifica-app-sell'
     | '/ressignifica-app-sell-pie'
     | '/termos-de-uso'
+    | '/70-frases/obrigado'
+    | '/70-frases/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -122,10 +151,13 @@ export interface FileRouteTypes {
     | '/ressignifica-app-sell'
     | '/ressignifica-app-sell-pie'
     | '/termos-de-uso'
+    | '/70-frases/obrigado'
+    | '/70-frases'
   id:
     | '__root__'
     | '/'
     | '/$slug'
+    | '/70-frases'
     | '/appsre'
     | '/appsre-obrigado'
     | '/jornada-de-honra'
@@ -133,11 +165,14 @@ export interface FileRouteTypes {
     | '/ressignifica-app-sell'
     | '/ressignifica-app-sell-pie'
     | '/termos-de-uso'
+    | '/70-frases/obrigado'
+    | '/70-frases/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   SlugRoute: typeof SlugRoute
+  R70FrasesRoute: typeof R70FrasesRouteWithChildren
   AppsreRoute: typeof AppsreRoute
   AppsreObrigadoRoute: typeof AppsreObrigadoRoute
   JornadaDeHonraRoute: typeof JornadaDeHonraRoute
@@ -149,53 +184,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/$slug': {
-      id: '/$slug'
-      path: '/$slug'
-      fullPath: '/$slug'
-      preLoaderRoute: typeof SlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/appsre': {
-      id: '/appsre'
-      path: '/appsre'
-      fullPath: '/appsre'
-      preLoaderRoute: typeof AppsreRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/appsre-obrigado': {
-      id: '/appsre-obrigado'
-      path: '/appsre-obrigado'
-      fullPath: '/appsre-obrigado'
-      preLoaderRoute: typeof AppsreObrigadoRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/jornada-de-honra': {
-      id: '/jornada-de-honra'
-      path: '/jornada-de-honra'
-      fullPath: '/jornada-de-honra'
-      preLoaderRoute: typeof JornadaDeHonraRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/politica-de-privacidade': {
-      id: '/politica-de-privacidade'
-      path: '/politica-de-privacidade'
-      fullPath: '/politica-de-privacidade'
-      preLoaderRoute: typeof PoliticaDePrivacidadeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ressignifica-app-sell': {
-      id: '/ressignifica-app-sell'
-      path: '/ressignifica-app-sell'
-      fullPath: '/ressignifica-app-sell'
-      preLoaderRoute: typeof RessignificaAppSellRouteImport
+    '/termos-de-uso': {
+      id: '/termos-de-uso'
+      path: '/termos-de-uso'
+      fullPath: '/termos-de-uso'
+      preLoaderRoute: typeof TermosDeUsoRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ressignifica-app-sell-pie': {
@@ -205,19 +198,97 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RessignificaAppSellPieRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/termos-de-uso': {
-      id: '/termos-de-uso'
-      path: '/termos-de-uso'
-      fullPath: '/termos-de-uso'
-      preLoaderRoute: typeof TermosDeUsoRouteImport
+    '/ressignifica-app-sell': {
+      id: '/ressignifica-app-sell'
+      path: '/ressignifica-app-sell'
+      fullPath: '/ressignifica-app-sell'
+      preLoaderRoute: typeof RessignificaAppSellRouteImport
       parentRoute: typeof rootRouteImport
+    }
+    '/politica-de-privacidade': {
+      id: '/politica-de-privacidade'
+      path: '/politica-de-privacidade'
+      fullPath: '/politica-de-privacidade'
+      preLoaderRoute: typeof PoliticaDePrivacidadeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/jornada-de-honra': {
+      id: '/jornada-de-honra'
+      path: '/jornada-de-honra'
+      fullPath: '/jornada-de-honra'
+      preLoaderRoute: typeof JornadaDeHonraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/appsre-obrigado': {
+      id: '/appsre-obrigado'
+      path: '/appsre-obrigado'
+      fullPath: '/appsre-obrigado'
+      preLoaderRoute: typeof AppsreObrigadoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/appsre': {
+      id: '/appsre'
+      path: '/appsre'
+      fullPath: '/appsre'
+      preLoaderRoute: typeof AppsreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/70-frases': {
+      id: '/70-frases'
+      path: '/70-frases'
+      fullPath: '/70-frases'
+      preLoaderRoute: typeof R70FrasesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$slug': {
+      id: '/$slug'
+      path: '/$slug'
+      fullPath: '/$slug'
+      preLoaderRoute: typeof SlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/70-frases/': {
+      id: '/70-frases/'
+      path: '/'
+      fullPath: '/70-frases/'
+      preLoaderRoute: typeof R70FrasesIndexRouteImport
+      parentRoute: typeof R70FrasesRoute
+    }
+    '/70-frases/obrigado': {
+      id: '/70-frases/obrigado'
+      path: '/obrigado'
+      fullPath: '/70-frases/obrigado'
+      preLoaderRoute: typeof R70FrasesObrigadoRouteImport
+      parentRoute: typeof R70FrasesRoute
     }
   }
 }
 
+interface R70FrasesRouteChildren {
+  R70FrasesObrigadoRoute: typeof R70FrasesObrigadoRoute
+  R70FrasesIndexRoute: typeof R70FrasesIndexRoute
+}
+
+const R70FrasesRouteChildren: R70FrasesRouteChildren = {
+  R70FrasesObrigadoRoute: R70FrasesObrigadoRoute,
+  R70FrasesIndexRoute: R70FrasesIndexRoute,
+}
+
+const R70FrasesRouteWithChildren = R70FrasesRoute._addFileChildren(
+  R70FrasesRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   SlugRoute: SlugRoute,
+  R70FrasesRoute: R70FrasesRouteWithChildren,
   AppsreRoute: AppsreRoute,
   AppsreObrigadoRoute: AppsreObrigadoRoute,
   JornadaDeHonraRoute: JornadaDeHonraRoute,

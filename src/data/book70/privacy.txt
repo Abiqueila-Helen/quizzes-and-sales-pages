@@ -1,0 +1,176 @@
+﻿Política de Privacidade — Sites e Páginas de Vendas Figtree
+Última atualização: 27/11/2026
+
+
+Esta Política de Privacidade explica quais dados pessoais a Figtree coleta quando você visita nossos sites, landing pages e páginas de vendas, para que esses dados são usados, com quem são compartilhados e como você pode exercer seus direitos, em conformidade com a Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018).
+
+
+Ao navegar em nossas páginas, preencher um formulário ou realizar uma compra, você declara ter lido e compreendido esta Política.
+
+
+________________
+
+
+1. Quem somos e a quem se aplica esta política
+A FIGTREE IA TECNOLOGIA E SISTEMAS LTDA é uma empresa inscrita no CNPJ sob o nº 43.628.929/0001-72, com sede em Av. Randolfo Borges Mundim, 764, Planalto, Patos de Minas – MG ("Figtree", "nós").
+
+
+Esta Política se aplica a:
+
+
+* Visitantes dos sites institucionais, blogs, landing pages e páginas de vendas da Figtree;
+* Leads, ou seja, pessoas que preenchem formulários, se inscrevem em listas, baixam materiais ou entram em contato pelos nossos canais;
+* Compradores de produtos, serviços, cursos ou assinaturas ofertados nessas páginas.
+
+
+O uso dos aplicativos e plataformas da Figtree, após o cadastro, é regido por políticas e termos de uso próprios de cada produto.
+2. Papel da Figtree no tratamento dos dados
+Para os dados coletados em nossos sites e páginas de vendas, a Figtree atua como controladora, ou seja, é quem decide como e para que os dados pessoais são tratados.
+
+
+Quando utilizamos fornecedores (hospedagem, pagamento, e-mail marketing, análise de tráfego etc.), eles atuam como operadores, tratando os dados em nosso nome e conforme nossas instruções, ou como controladores independentes, de acordo com suas próprias políticas.
+3. Quais dados coletamos
+3.1. Dados que você nos fornece
+* Dados de contato e identificação: nome, e-mail, telefone/WhatsApp, empresa, cargo, cidade/estado e outras informações que você preencher em formulários;
+* Dados de compra: nome, CPF ou CNPJ, e-mail, telefone, endereço de cobrança e informações do produto adquirido;
+* Comunicações: mensagens enviadas por formulário, e-mail, chat ou WhatsApp, incluindo dúvidas e solicitações de suporte.
+
+
+Dados de cartão de crédito são informados diretamente na plataforma de pagamento parceira e não são armazenados pela Figtree. Recebemos apenas informações necessárias para confirmar a transação (como status do pagamento, valor, forma de pagamento e, eventualmente, os últimos dígitos do cartão).
+3.2. Dados coletados automaticamente
+* Dados técnicos e de navegação: endereço IP, data e hora de acesso, tipo de navegador e dispositivo, sistema operacional, páginas visitadas, tempo de permanência e página de origem;
+* Dados de campanhas: parâmetros de URL (como UTMs), anúncio ou link pelo qual você chegou à página;
+* Cookies e tecnologias semelhantes: conforme descrito na Seção 11.
+3.3. Dados recebidos de terceiros
+Podemos receber dados de plataformas de anúncios e redes sociais (por exemplo, formulários de cadastro preenchidos dentro do Facebook ou Instagram) quando você opta por interagir com nossos anúncios nesses ambientes.
+4. Para que usamos os dados
+Utilizamos os dados pessoais para:
+
+
+1. Responder contatos e atender solicitações feitas por formulários, e-mail, chat ou WhatsApp;
+2. Processar compras, emitir notas fiscais, liberar acesso a produtos e prestar suporte pós-venda;
+3. Enviar comunicações sobre conteúdos, eventos, materiais, produtos e ofertas da Figtree, quando houver consentimento ou legítimo interesse, sempre com opção de descadastro;
+4. Mensurar e melhorar o desempenho dos sites, páginas e campanhas, com base em dados estatísticos e, sempre que possível, agregados;
+5. Exibir anúncios relevantes em plataformas de terceiros, quando você autorizar cookies de marketing;
+6. Garantir a segurança das páginas, prevenir fraudes e abusos;
+7. Cumprir obrigações legais e regulatórias, inclusive fiscais;
+8. Exercer direitos em processos judiciais, administrativos ou arbitrais.
+
+
+A Figtree não vende dados pessoais.
+5. Bases legais
+Tratamos dados pessoais com fundamento nas seguintes bases legais previstas no art. 7º da LGPD:
+
+
+Finalidade
+	Base legal
+	Processar compras, liberar acesso e prestar suporte
+	Execução de contrato ou de procedimentos preliminares (art. 7º, V)
+	Emissão de notas fiscais e guarda de registros
+	Cumprimento de obrigação legal ou regulatória (art. 7º, II)
+	Guarda de registros de acesso (Marco Civil da Internet)
+	Cumprimento de obrigação legal (art. 7º, II)
+	Responder contatos e solicitações
+	Procedimentos preliminares a contrato ou legítimo interesse (art. 7º, V e IX)
+	E-mail marketing e comunicações promocionais
+	Consentimento ou legítimo interesse, com opção de descadastro (art. 7º, I e IX)
+	Cookies analíticos e de marketing
+	Consentimento (art. 7º, I)
+	Segurança e prevenção a fraudes
+	Legítimo interesse (art. 7º, IX)
+	Defesa em processos
+	Exercício regular de direitos (art. 7º, VI)
+	6. Com quem compartilhamos os dados
+Compartilhamos dados pessoais somente na medida necessária e com:
+
+
+* Plataformas de pagamento e checkout, para processar compras, reembolsos e prevenção a fraudes;
+* Provedores de hospedagem e infraestrutura, onde nossos sites e bancos de dados ficam armazenados;
+* Ferramentas de e-mail marketing, CRM e atendimento (incluindo WhatsApp Business), para gerenciar contatos e comunicações;
+* Ferramentas de análise e publicidade, como Google (Analytics, Ads, Tag Manager) e Meta (Facebook e Instagram), quando você autorizar cookies dessas categorias;
+* Provedores de inteligência artificial, quando utilizados em atendimentos automatizados ou assistentes disponíveis nas páginas;
+* Contabilidade e assessoria jurídica, para cumprimento de obrigações legais;
+* Autoridades públicas, quando houver obrigação legal ou ordem judicial.
+
+
+Exigimos de nossos fornecedores medidas de segurança e confidencialidade compatíveis com esta Política e com a LGPD.
+7. Transferência internacional de dados
+Alguns de nossos fornecedores (como Google, Meta e provedores de nuvem ou de inteligência artificial) podem armazenar ou processar dados fora do Brasil. Nesses casos, a transferência ocorre conforme o art. 33 da LGPD, com base em mecanismos como cláusulas contratuais, garantias de cumprimento dos princípios da LGPD e/ou países com grau adequado de proteção.
+8. Por quanto tempo guardamos os dados
+Tipo de dado
+	Prazo de retenção
+	Dados de leads (formulários e listas)
+	Enquanto houver interesse legítimo ou consentimento ativo; excluídos em até 30 dias após solicitação de descadastro/exclusão
+	Dados de compra e registros fiscais
+	Pelo prazo legal, em geral 5 (cinco) anos
+	Registros de acesso (logs)
+	6 (seis) meses, conforme o Marco Civil da Internet
+	Cookies
+	Conforme o prazo de cada cookie, indicado na ferramenta de consentimento
+	Comunicações de atendimento
+	Enquanto necessárias para o atendimento e eventual defesa de direitos
+	
+
+Encerrados os prazos, os dados são excluídos ou anonimizados, salvo quando a guarda for exigida por lei ou necessária para o exercício regular de direitos.
+9. Seus direitos como titular
+Nos termos do art. 18 da LGPD, você pode solicitar a qualquer momento:
+
+
+* Confirmação da existência de tratamento e acesso aos seus dados;
+* Correção de dados incompletos, inexatos ou desatualizados;
+* Anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a LGPD;
+* Portabilidade dos dados a outro fornecedor;
+* Eliminação dos dados tratados com base no consentimento;
+* Informação sobre com quem compartilhamos seus dados;
+* Informação sobre a possibilidade de não fornecer consentimento e suas consequências;
+* Revogação do consentimento;
+* Oposição a tratamentos realizados com base em legítimo interesse.
+
+
+Para descadastrar-se de e-mails, basta clicar no link "descadastrar" presente em todas as nossas mensagens.
+
+
+Para exercer os demais direitos, envie sua solicitação para [E-MAIL DE CONTATO DA FIGTREE]. Responderemos em até 15 (quinze) dias. Poderemos solicitar informações adicionais para confirmar sua identidade antes de atender ao pedido.
+
+
+Você também pode apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD) — www.gov.br/anpd.
+10. Segurança dos dados
+Adotamos medidas técnicas e administrativas para proteger os dados pessoais, incluindo:
+
+
+* Criptografia em trânsito (HTTPS/TLS) em todas as páginas;
+* Controle de acesso restrito a pessoas autorizadas;
+* Uso de fornecedores com padrões reconhecidos de segurança;
+* Backups e monitoramento de sistemas.
+
+
+Nenhum sistema é totalmente imune a riscos. Em caso de incidente de segurança que possa acarretar risco ou dano relevante, comunicaremos a ANPD e os titulares afetados, conforme o art. 48 da LGPD.
+11. Cookies e tecnologias de rastreamento
+Cookies são pequenos arquivos armazenados no seu navegador. Em nossas páginas, utilizamos:
+
+
+Categoria
+	Para que serve
+	Necessita consentimento?
+	Estritamente necessários
+	Funcionamento básico da página, segurança, carrinho e checkout
+	Não
+	Analíticos
+	Entender como as páginas são usadas (ex.: Google Analytics)
+	Sim
+	Marketing e publicidade
+	Medir conversões e exibir anúncios personalizados (ex.: Meta Pixel, Google Ads, TikTok Pixel)
+	Sim
+	
+
+Ao acessar nossas páginas, você pode aceitar, recusar ou personalizar os cookies não essenciais pelo aviso/banner de cookies. Você também pode gerenciar ou apagar cookies nas configurações do seu navegador. Recusar cookies analíticos e de marketing não impede a navegação nem a compra.
+12. Links para sites de terceiros
+Nossas páginas podem conter links para sites, redes sociais e plataformas de terceiros (incluindo o checkout de parceiros de pagamento). Esses ambientes têm políticas de privacidade próprias, e recomendamos que você as consulte. A Figtree não se responsabiliza pelas práticas de privacidade de terceiros.
+13. Menores de idade
+Nossos sites e ofertas são destinados a maiores de 18 anos. Não coletamos intencionalmente dados de crianças e adolescentes. Caso identifiquemos esse tipo de dado sem a devida autorização, ele será excluído.
+14. Encarregado pelo Tratamento de Dados (DPO)
+Encarregada: Ana Paula Pereira Cirilo Contato: [E-MAIL DE CONTATO DA FIGTREE]
+15. Alterações desta política
+Esta Política pode ser atualizada periodicamente para refletir mudanças em nossas práticas ou na legislação. A versão vigente estará sempre disponível nesta página, com a data da última atualização indicada no topo. Alterações relevantes poderão ser comunicadas também por e-mail aos contatos cadastrados.
+16. Contato
+FIGTREE IA TECNOLOGIA E SISTEMAS LTDA CNPJ: 43.628.929/0001-72 Av. Randolfo Borges Mundim, 764, Planalto, Patos de Minas – MG E-mail: [E-MAIL DE CONTATO DA FIGTREE]

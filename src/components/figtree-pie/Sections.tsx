@@ -140,7 +140,7 @@ function FeatureBlock({
           <div className="mt-8 overflow-hidden rounded-[32px]" style={{ background: FIG.white }}>
             <img
               src={image}
-              alt={title}
+              alt={`${tag} — Ressignifica`}
               loading="lazy"
               className="mx-auto block w-full max-w-[320px] object-contain p-6"
             />

@@ -24,7 +24,7 @@ Regra de honestidade da `implementation-orchestrator`: ✅ só para o que foi im
 UNVERIFIED, BLOCKED e FAIL viram ❌, com o motivo. Nunca ✅ por "compilou".
 
 ### 2. Prints de cada item ✅ visível
-- Tire da tela REAL e diga qual: a produção depois do deploy, ou o ambiente local (`npm run dev` → http://localhost:8080)
+- Tire da tela REAL e diga qual: a produção depois do deploy (`https://scalix.com.br/<rota>`), ou o ambiente local (`npm run dev` → http://localhost:8080/<rota>)
   se ainda não subiu.
 - Use o MCP de navegador que estiver disponível na máquina, numa aba nova (não reaproveite abas de quem está usando).
   Sem MCP de navegador, use um navegador sem janela (Playwright/Chromium) apontando para o mesmo endereço.
@@ -39,15 +39,15 @@ UNVERIFIED, BLOCKED e FAIL viram ❌, com o motivo. Nunca ✅ por "compilou".
 ### 3. Manifesto `entrega.json`
 Grave na pasta da entrega:
 ```json
-{"titulo": "Contatos → Importar planilha", "link": "https://app.insightagency-ia.com.br/",
+{"titulo": "Página /appsre → Compra", "link": "https://scalix.com.br/appsre",
  "resumo": "1–2 frases, na língua de quem usa (sem jargão técnico, sem nome de tabela/função)",
  "itens": [
-   {"status": "ok",    "titulo": "Importar contatos",  "descricao": "o que a pessoa consegue fazer agora", "imagem": "1-importar.png"},
-   {"status": "falta", "titulo": "Aviso por e-mail",   "descricao": "por que ainda não"},
+   {"status": "ok",    "titulo": "Botão de compra",    "descricao": "o que a pessoa consegue fazer agora", "imagem": "1-compra.png"},
+   {"status": "falta", "titulo": "Cupom de desconto",  "descricao": "por que ainda não"},
    {"status": "voce",  "titulo": "Atualizar a stack no Portainer", "descricao": "o que a pessoa precisa fazer"}]}
 ```
 `status`: `ok` = ✅ pronto e testado (vai com o print) · `falta` = ❌ não implementado / não deu · `voce` = 👉 ação da
-pessoa. É o mesmo formato usado nas outras máquinas da equipe, então a entrega pode ser reenviada de lá sem retrabalho.
+pessoa. Use sempre este formato, para a pasta poder ser reenviada sem retrabalho.
 
 No fim, mostre o caminho completo da pasta e dos prints na resposta.
 

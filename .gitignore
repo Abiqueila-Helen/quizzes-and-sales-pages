@@ -80,3 +80,8 @@ vite.config.ts.timestamp*
 # Se usar Next.js:
 .next/
 out/
+
+# =========================================================
+# ENTREGAS (prints e entrega.json, ver skill entrega-da-implementacao)
+# =========================================================
+.entregas/

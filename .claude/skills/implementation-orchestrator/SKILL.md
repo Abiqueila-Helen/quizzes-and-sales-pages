@@ -42,7 +42,7 @@ Na Fase 1 é proibido editar código de produto, rodar migração, fazer deploy,
 ### 1.1 Contexto
 - Leia o `CLAUDE.md` do projeto (e os das subpastas relevantes), memórias e instruções locais. **Instrução do projeto prevalece sobre esta skill** (ex.: onde salvar plano, quem aprova, o que nunca fazer).
 - `git status` e `git log -5`: veja o que já está alterado e **preserve mudança alheia**.
-- Descubra como se testa neste projeto: `package.json` (scripts), `Makefile`, `pyproject`, CI, README. **Nunca invente comando.** Se não houver suíte, o plano de teste usa verificação real (rodar o script, chamar a API, abrir a tela) e diz isso.
+- Descubra como se testa neste projeto: `package.json` (scripts), README e o `CLAUDE.md`. **Nunca invente comando.** Aqui não há suíte de testes automatizados: os comandos reais são `npm run lint` e `npm run build`; o resto é verificação no navegador (localhost:8080 ou scalix.com.br), e o plano diz isso.
 - Procure plano aberto (arquivo com itens `[ ]` ainda pendentes) do mesmo assunto. Se existir, pergunte se é para continuar ou começar outro.
 
 ### 1.2 Quebrar o pedido em itens — sem furo
@@ -66,7 +66,7 @@ Pergunte só o que muda requisito, comportamento visível, arquitetura, integrid
 Se algum item cria ou muda uma tela (página, painel, modal, formulário, e-mail, PDF, relatório visual), **desenhe as
 telas antes do plano**:
 
-1. Faça um **protótipo em HTML** autocontido (um arquivo, sem build, abre direto no navegador), fiel ao visual do
+1. Faça **uma versão em HTML por opção** do que vai mudar (se houver só uma opção, uma basta; se houver várias, coloque-as num mesmo arquivo com botão para alternar e marque a recomendada). Cada versão é autocontida (um arquivo, sem build, abre direto no navegador), fiel ao visual do
    projeto (tema, cores, fontes, componentes que já existem) e com **dados realistas** do próprio sistema, marcados
    como exemplo. Uma tela por item visual; se houver estados importantes (vazio, carregando, erro, celular,
    tema claro/escuro, cores), mostre com botões no topo do protótipo.
@@ -84,9 +84,9 @@ Pedido sem nenhuma tela: pule para 1.6 e diga "sem telas neste pedido".
 Liste **tudo** de que a implementação depende e confira **de verdade** (rodando o comando, chamando a API, abrindo o
 painel), sem supor:
 
-- integrações e conexões (API de terceiro, webhook, WhatsApp, e-mail, banco, MCP), contas e logins;
+- integrações e conexões (API ou webhook de terceiro, checkout como Hotmart e Cakto, rastreamento, e-mail, MCP), contas e logins;
 - chaves, tokens e segredos (só conferir que existem e funcionam; nunca mostrar o valor);
-- acesso a servidor, VPS, repositório, deploy; serviços no ar; dados de que a tela depende (rota que devolve o dado);
+- acesso ao repositório e o site no ar (scalix.com.br); dados de que a tela depende;
 - ferramentas do próprio ambiente (navegador do MCP, CLI, permissões).
 
 Monte a tabela na conversa e no plano (seção **Prontidão**):
@@ -98,7 +98,7 @@ Monte a tabela na conversa e no plano (seção **Prontidão**):
 
 - O que **dá para conectar sozinho** com segurança (reversível, sem dado de cliente, sem custo): conecte já, confira e
   marque 🟢 com a evidência.
-- **Rota alternativa antes do 🔴** (prática do NEXUS): se um pré-requisito falta, procure outro caminho que entregue
+- **Rota alternativa antes do 🔴:** se um pré-requisito falta, procure outro caminho que entregue
   **o mesmo resultado** (outro conector já ligado, outra rota da API, outra ferramenta do ambiente). Achou: marque 🟢
   e escreva "Caminho trocado: de X para Y". Se a troca entrega menos do que foi pedido, ela não vale: fica 🔴.
 - O que depende do usuário (login, pagamento, QR, aprovação de terceiro): 🔴 **destacado**, com o passo a passo
@@ -128,7 +128,7 @@ Cada item do plano precisa ter: objetivo, arquivos/áreas, passos de implementa�
 ### 2.1 Antes de começar
 - Releia o plano, o `CLAUDE.md` e o `git status`. Se o repositório mudou desde o plano, reconcilie primeiro (atualize o plano e avise se mudar algo material).
 - Troque o status para `STATUS: EM EXECUÇÃO` e registre a aprovação (data + palavras do usuário).
-- Rode a **linha de base**: a suíte/checagens que existem, antes de mexer. Anote o resultado. Isso separa falha que já existia de falha causada por você.
+- Rode a **linha de base**: `npm run lint` e `npm run build`, antes de mexer. Anote o resultado. Isso separa falha que já existia de falha causada por você.
 
 ### 2.2 O laço — um item de cada vez
 Para cada item, na ordem das ondas:
@@ -137,11 +137,11 @@ Para cada item, na ordem das ondas:
 2. **Teste primeiro, quando fizer sentido** — escreva ou ajuste o teste do item (TDD quando prático) e veja-o falhar pelo motivo certo.
 3. **Implementar** — mudança pequena e coerente, só o que o item pede.
 4. **Revisar** — leia o próprio diff (`git diff` dos arquivos do item) procurando: bug de lógica, caso de borda, erro/estado vazio/retry, segurança (segredo, injeção, permissão), nome e estilo iguais ao código vizinho, escopo (nada além do item), código morto e debug esquecido. Corrija o que achar antes de testar.
-5. **Testar** — rode **cada teste do plano de teste do item**, mais type-check/lint/build quando o projeto tiver. Verifique também a ligação com o que o item toca (UI → API → banco, job → fila, etc.).
-6. **Se falhar** — leia a saída real, ache a causa raiz, corrija e rode de novo o teste que falhou **e** os que já passaram. Até 3 tentativas com causas diferentes. Antes de desistir, tente uma **rota alternativa** (prática do NEXUS): outro caminho que entregue o mesmo resultado, registrado como "Caminho trocado: de X para Y" (menos do que o pedido não vale). Sem rota: marque `BLOCKED`, preencha no item **"O que falta / Como retomar"** (o que destrava, quem faz, de qual passo seguir) e siga para o próximo item **que não depende dele**.
+5. **Testar** — rode **cada teste do plano de teste do item**, mais `npm run lint` e `npm run build`. Verifique também a ligação com o que o item toca (UI → API → banco, job → fila, etc.).
+6. **Se falhar** — leia a saída real, ache a causa raiz, corrija e rode de novo o teste que falhou **e** os que já passaram. Até 3 tentativas com causas diferentes. Antes de desistir, tente uma **rota alternativa**: outro caminho que entregue o mesmo resultado, registrado como "Caminho trocado: de X para Y" (menos do que o pedido não vale). Sem rota: marque `BLOCKED`, preencha no item **"O que falta / Como retomar"** (o que destrava, quem faz, de qual passo seguir) e siga para o próximo item **que não depende dele**.
 7. **Marcar o check** — só depois de ver passar: `[x]` em Implementação, Revisão e Teste, cada critério de aceite atendido marcado, status `PASS`, e na *Evidência* o comando rodado + o resultado observado (resumo da saída, contagem de testes, print/log em arquivo). Atualize a linha do item no painel.
 8. **Regressão curta** — se o item mexeu em algo que um item já `PASS` usa, rode de novo os testes daquele item.
-9. **Avançar** — próximo item. Não pare para perguntar entre itens se tudo está dentro do plano aprovado.
+9. **Checkpoint e avançar** — ao fim de cada item, pare e mostre: o que mudou (arquivos), o resultado de `npm run lint` e `npm run build`, e o print da tela alterada. Espere a pessoa dizer "ok" (ou "segue") antes do próximo item. Se ela já tiver dito para seguir sem parar, siga direto.
 
 O arquivo do plano é atualizado a **cada** item, não só no fim. Se a sessão cair, o plano mostra exatamente onde parou.
 
@@ -157,7 +157,7 @@ Itens marcados paralelizáveis na mesma onda podem ir para subagentes (ferrament
 Depois do último item:
 1. **Integração e regressão geral** — suíte completa, build, e os fluxos que cruzam itens.
 2. **Ponta a ponta** — a jornada real do usuário que o pedido muda (navegador, chamada real da API, script rodando), quando o ambiente permitir.
-3. **Deploy** (só se o pedido inclui ou o plano aprovado prevê): siga a seção *Deploy* do `CLAUDE.md` do projeto. Confirme com quem pediu antes de mexer na produção, confira depois do deploy (saúde da API + a tela real) e tire os prints da entrega na produção. Deploy que não deu certo: volte para a versão anterior (o `CLAUDE.md` diz como) e o item fica `FAIL`.
+3. **Commit, imagem e deploy não são do Claude.** A pessoa faz o commit, o build da imagem, o push para o Docker Hub e a troca da tag no Portainer (passo a passo em `Instructions.md`). Ao fim, entregue: a lista de arquivos alterados, a versão sugerida da imagem (a próxima após a atual, ex.: `v0.0.14` se a atual for `v0.0.13`) e os passos de publicação. Depois que a pessoa publicar, confira a página em https://scalix.com.br/<rota> se ela pedir.
 4. Atualize o painel e troque o status para `STATUS: CONCLUÍDO`, ou `CONCLUÍDO COM PENDÊNCIAS` se algo não for `PASS`.
 5. **Relatório final** ao usuário:
    - o que mudou (por item, uma linha);
@@ -166,7 +166,7 @@ Depois do último item:
    - os fluxos de integração/E2E verificados;
    - limitações, riscos, o que não foi verificado e as ações manuais que ficam com o usuário;
    - o caminho do arquivo do plano.
-6. **Aprender no fim** (prática do NEXUS): antes da entrega, olhe o que aconteceu. Se algo falhou, se uma rota teve
+6. **Aprender no fim:** antes da entrega, olhe o que aconteceu. Se algo falhou, se uma rota teve
    que ser trocada ou se o usuário corrigiu você, grave **no máximo uma lição** que evitaria isso na próxima (em
    `docs/licoes.md`, que vai no mesmo commit e chega ao time pelo `git pull`) e anote em *Aprendizados* no plano.
    Nada novo: escreva "sem lição nova". Não grave o que o código, o git ou o `CLAUDE.md` já dizem.
@@ -199,7 +199,7 @@ Implementação marcada **não** significa revisão ou teste aprovados: são tr�
 ## Retomar em outra sessão
 "Continua", "onde parou", "segue o plano": abra o arquivo do plano mais recente com status `EM EXECUÇÃO`, confira o `git status` contra o que o plano diz, e continue do primeiro item que não está `PASS`. Não refaça item `PASS`, a não ser que mudanças novas invalidem a evidência dele; nesse caso, rode os testes de novo.
 
-**Retomada de item travado** (prática do NEXUS): quando o usuário avisar que conectou ou liberou o que faltava ("pronto", "conectei", "liberei"), procure os itens `BLOCKED` cujo *O que falta* bate com isso, confira de novo **de verdade** e retome do passo escrito em *Como retomar*, sem esperar outro pedido e sem refazer o que já é `PASS`.
+**Retomada de item travado:** quando o usuário avisar que conectou ou liberou o que faltava ("pronto", "conectei", "liberei"), procure os itens `BLOCKED` cujo *O que falta* bate com isso, confira de novo **de verdade** e retome do passo escrito em *Como retomar*, sem esperar outro pedido e sem refazer o que já é `PASS`.
 
 ## Segurança e escopo
-Siga as instruções do projeto e o escopo pedido. Preserve mudanças que não são suas. Peça confirmação antes de: ação destrutiva, apagar dado, migração em produção, deploy, efeito externo relevante. Nunca exponha segredo no plano, no log ou na resposta. Não adicione dependência, serviço externo, hook ou CI sem checar se faz sentido no projeto e sem aprovação quando for consequente.
+Siga as instruções do projeto e o escopo pedido. Preserve mudanças que não são suas. O Claude não faz commit, push, build de imagem nem deploy: edita os arquivos e a pessoa publica. Peça confirmação antes de: ação destrutiva, apagar dado, migração em produção, efeito externo relevante. Nunca exponha segredo no plano, no log ou na resposta. Não adicione dependência, serviço externo, hook ou CI sem checar se faz sentido no projeto e sem aprovação quando for consequente.

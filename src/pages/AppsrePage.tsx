@@ -818,6 +818,13 @@ function Planos() {
           className="mx-auto mt-9 max-w-2xl text-center text-sm leading-relaxed"
           style={{ color: BRAND.muted }}
         >
+          No checkout é adicionada uma taxa de R$ 0,99. Totais: R$ 48,87 no plano anual e R$ 23,19
+          no plano trimestral.
+        </p>
+        <p
+          className="mx-auto mt-3 max-w-2xl text-center text-sm leading-relaxed"
+          style={{ color: BRAND.muted }}
+        >
           Pagamento seguro via Pix ou cartão. Acesso ao app liberado automaticamente após a
           confirmação do pagamento. Você pode cancelar a renovação quando quiser.
         </p>
@@ -1031,7 +1038,7 @@ function Footer() {
             Termos de Uso
           </a>
           <a
-            href="https://wa.me/19991703327"
+            href="https://wa.me/5519992085327?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20do%20Ressignifica%20e%20quero%20tirar%20uma%20d%C3%BAvida."
             target="_blank"
             rel="noopener noreferrer"
             className="hover:opacity-70"

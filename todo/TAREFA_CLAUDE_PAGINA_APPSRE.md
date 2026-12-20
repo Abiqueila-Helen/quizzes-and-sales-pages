@@ -24,17 +24,17 @@
 Substituir o conteúdo da página https://scalix.com.br/appsre pela copy da seção 4.3, removendo toda promessa da versão antiga do app, mantendo os checkouts oficiais e deixando a página pronta para receber tráfego orgânico e pago.
 
 ### 4.1 Instruções de implementação
-- [ ] Inspecionar o repositório antes de editar: stack, rotas das páginas de venda, componentes, assets, scripts de build/teste e forma de deploy. Não assumir framework.
-- [ ] A rota alvo desta tarefa é **/appsre** (https://scalix.com.br/appsre), indicada pelo Héber em 19/12/2026. É ela que recebe a nova copy e vira a página de vendas oficial do Ressignifica. Não alterar outras rotas de venda sem o Héber pedir; se outra versão continuar no ar com oferta antiga, apenas reportar no relatório final.
-- [ ] Não alterar backend, autenticação, liberação automática de acesso, webhooks ou integração com Cakto. Esta tarefa é de página/copy/apresentação.
-- [ ] Manter exatamente os links de checkout da seção 2 nos botões dos planos.
-- [ ] Usar assets já existentes no repositório quando servirem (mockups do app, capa do livro). Não usar imagem de banco genérica de "ansiedade/procrastinação". Se faltar imagem vertical do app, deixar placeholder claro e listar no relatório final o que falta.
-- [ ] Mobile first: a maioria do tráfego virá de Instagram/TikTok. Botão de compra visível sem rolagem infinita, texto legível, planos comparáveis na tela do celular.
-- [ ] Atualizar title, meta description e Open Graph para a nova proposta.
+- [x] Inspecionar o repositório antes de editar: stack, rotas das páginas de venda, componentes, assets, scripts de build/teste e forma de deploy. Não assumir framework.
+- [x] A rota alvo desta tarefa é **/appsre** (https://scalix.com.br/appsre), indicada pelo Héber em 19/12/2026. É ela que recebe a nova copy e vira a página de vendas oficial do Ressignifica. Não alterar outras rotas de venda sem o Héber pedir; se outra versão continuar no ar com oferta antiga, apenas reportar no relatório final.
+- [x] Não alterar backend, autenticação, liberação automática de acesso, webhooks ou integração com Cakto. Esta tarefa é de página/copy/apresentação.
+- [x] Manter exatamente os links de checkout da seção 2 nos botões dos planos.
+- [x] Usar assets já existentes no repositório quando servirem (mockups do app, capa do livro). Não usar imagem de banco genérica de "ansiedade/procrastinação". Se faltar imagem vertical do app, deixar placeholder claro e listar no relatório final o que falta.
+- [x] Mobile first: a maioria do tráfego virá de Instagram/TikTok. Botão de compra visível sem rolagem infinita, texto legível, planos comparáveis na tela do celular.
+- [x] Atualizar title, meta description e Open Graph para a nova proposta.
 - [ ] Garantir acessibilidade básica: contraste, alt text nas imagens, botões com texto claro.
 - [ ] Se já houver analytics/pixel no projeto, manter e disparar eventos de clique nos botões de plano com nome do plano. Se não houver, não instalar ferramenta nova sem o Héber aprovar; apenas deixar os botões identificáveis.
-- [ ] Rodar build/testes existentes do repositório e corrigir o que a mudança quebrar.
-- [ ] Testar manualmente: página abre no mobile e desktop, botões levam aos checkouts corretos, nenhum link quebrado, nenhuma menção às funções removidas.
+- [x] Rodar build/testes existentes do repositório e corrigir o que a mudança quebrar.
+- [x] Testar manualmente: página abre no mobile e desktop, botões levam aos checkouts corretos, nenhum link quebrado, nenhuma menção às funções removidas.
 - [ ] Fazer commit com mensagem clara e, se o fluxo do repositório for deploy automático, subir. Se deploy exigir aprovação, deixar pronto e avisar o Héber.
 - [ ] Entregar relatório final curto: o que mudou, arquivos alterados, como testar, o que ficou faltando.
 
@@ -149,12 +149,12 @@ Daqui a um ano, você vai ter repetido alguma frase todos os dias. A pergunta é
 Botão: **Começar minha trilha agora**
 
 ### 4.4 Critérios de aceite da página
-- [ ] Nenhuma menção a ansiedade/procrastinação como função do app, oferta de R$ 37, timer falso ou bônus inexistente.
-- [ ] Preços, planos, garantia e livro bônus iguais ao que está neste documento.
-- [ ] Botões apontando para os checkouts oficiais corretos.
-- [ ] Página legível e rápida no celular.
-- [ ] Title/meta/OG atualizados.
-- [ ] Build/testes do repositório passando.
+- [x] Nenhuma menção a ansiedade/procrastinação como função do app, oferta de R$ 37, timer falso ou bônus inexistente.
+- [x] Preços, planos, garantia e livro bônus iguais ao que está neste documento.
+- [x] Botões apontando para os checkouts oficiais corretos.
+- [x] Página legível e rápida no celular.
+- [x] Title/meta/OG atualizados.
+- [x] Build/testes do repositório passando.
 - [ ] Héber aprovou a versão final antes de divulgar o link.
 
 ---

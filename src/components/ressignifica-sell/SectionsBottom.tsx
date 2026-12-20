@@ -16,11 +16,10 @@ import {
   ShieldCheck,
   Sparkles,
   Star,
-  Timer,
   Users,
 } from "lucide-react";
 
-import { Card, CHECKOUT, CTA, go, Reveal, SectionTitle, useCountdown } from "./ui";
+import { Card, CHECKOUT, CTA, go, Reveal, SectionTitle } from "./ui";
 import bonusComunidade from "@/assets/ressignifica-sell/bonus-comunidade.avif";
 import bonusWebinar from "@/assets/ressignifica-sell/bonus-webinar.avif";
 import fotoDaniela from "@/assets/appsre/Daniela.jpg";
@@ -63,15 +62,25 @@ export function Bonus() {
           {BONUS.map(({ img, tag, t, d, icon: Icon }, i) => (
             <Reveal key={t} delay={0.06 * i}>
               <Card className="h-full overflow-hidden !p-0">
-                <img src={img} alt={t} loading="lazy" width={1024} height={768} className="h-40 w-full object-cover" />
+                <img
+                  src={img}
+                  alt={t}
+                  loading="lazy"
+                  width={1024}
+                  height={768}
+                  className="h-40 w-full object-cover"
+                />
                 <div className="p-6">
-                   <span
-                     className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.14em]"
-                     style={{ background: "#00AFEF16", color: "#00AFEF" }}
-                   >
+                  <span
+                    className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.14em]"
+                    style={{ background: "#00AFEF16", color: "#00AFEF" }}
+                  >
                     <Gift className="h-3.5 w-3.5" /> {tag}
                   </span>
-                  <p className="mt-3 flex items-center gap-2 text-lg font-extrabold" style={{ color: "#373435" }}>
+                  <p
+                    className="mt-3 flex items-center gap-2 text-lg font-extrabold"
+                    style={{ color: "#373435" }}
+                  >
                     <Icon className="h-4.5 w-4.5" style={{ color: "#00AFEF" }} /> {t}
                   </p>
                   <p className="mt-2 text-sm leading-relaxed" style={{ color: "#2f3a48cc" }}>
@@ -106,10 +115,8 @@ type Plano = {
 
 const BASE_BULLETS = [
   "Acesso completo ao app",
-  "Biblioteca de áudios e vídeos",
-  "Microações e dashboard",
-  "Comunidade Secreta",
-  "Webinar exclusivo",
+  "Trilhas e categorias de afirmações",
+  "Evolução e lembretes diários",
 ];
 
 const PLANOS: Plano[] = [
@@ -119,8 +126,7 @@ const PLANOS: Plano[] = [
     precoMensalLabel: "por mês",
     precoTotal: "R$ 47,88",
     precoTotalLabel: "por ano",
-    sub: "Apenas R$ 3,99 por mês — economize 60%.",
-    economia: "Economize 60%",
+    sub: "Apenas R$ 3,99 por mês.",
     bullets: [...BASE_BULLETS, "Maior economia do ano"],
     cta: "Quero o Melhor Valor",
     url: CHECKOUT.anual,
@@ -132,70 +138,32 @@ const PLANOS: Plano[] = [
     precoMensalLabel: "por mês",
     precoTotal: "R$ 22,20",
     precoTotalLabel: "a cada 3 meses",
-    sub: "Apenas R$ 7,40 por mês — economize 25%.",
-    economia: "Economize 25%",
+    sub: "Apenas R$ 7,40 por mês.",
     bullets: [...BASE_BULLETS, "Melhor custo-benefício"],
     cta: "Quero Economizar",
     url: CHECKOUT.trimestral,
     selo: "Mais Popular",
     destaque: true,
   },
-  {
-    nome: "Mensal",
-    precoMensal: "R$ 9,90",
-    precoMensalLabel: "por mês",
-    precoTotal: "R$ 9,90",
-    precoTotalLabel: "por mês",
-    sub: "Ideal para quem deseja conhecer o aplicativo.",
-    bullets: BASE_BULLETS,
-    cta: "Começar Agora",
-    url: CHECKOUT.mensal,
-  },
 ];
 
-function TimeBox({ v, label }: { v: string; label: string }) {
-  return (
-    <div className="flex flex-col items-center">
-      <div className="rounded-2xl bg-white/15 px-4 py-2.5 text-2xl font-extrabold tabular-nums text-white">{v}</div>
-      <span className="mt-1.5 text-[10px] font-bold uppercase tracking-[0.16em] text-white/80">{label}</span>
-    </div>
-  );
-}
-
 export function Oferta() {
-  const { m, s } = useCountdown();
-
   return (
     <section id="oferta" className="py-16 sm:py-24" style={{ background: "#ebded6" }}>
       <div className="mx-auto max-w-5xl px-5">
-        <Reveal>
-            <div
-              className="mx-auto max-w-md rounded-3xl p-6 text-center"
-              style={{ background: "linear-gradient(135deg, #ED3237 0%, #C95241 100%)", boxShadow: "0 26px 55px -30px #F5863488" }}
-            >
-            <p className="flex items-center justify-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-white">
-              <Timer className="h-4 w-4" /> Condição especial expira em
-            </p>
-            <div className="mt-4 flex items-center justify-center gap-3">
-              <TimeBox v={m} label="min" />
-              <span className="text-2xl font-extrabold text-white/70">:</span>
-              <TimeBox v={s} label="seg" />
-            </div>
-          </div>
-        </Reveal>
-
         <div className="mt-10">
           <SectionTitle
             eyebrow="Escolha seu plano"
             title={
               <>
-                Menos que um café por semana para <span style={{ color: "#e8732e" }}>recuperar seus dias</span>.
+                Menos que um café por semana para{" "}
+                <span style={{ color: "#e8732e" }}>recuperar seus dias</span>.
               </>
             }
           />
         </div>
 
-        <div className="mt-10 grid items-start gap-5 lg:grid-cols-3">
+        <div className="mt-10 grid items-start gap-5 lg:grid-cols-2">
           {PLANOS.map((p, i) => (
             <Reveal key={p.nome} delay={0.06 * i}>
               <div
@@ -217,10 +185,16 @@ export function Oferta() {
                   </span>
                 )}
 
-                <p className="mt-2 text-sm font-extrabold uppercase tracking-[0.14em]" style={{ color: "#2f3a48cc" }}>
+                <p
+                  className="mt-2 text-sm font-extrabold uppercase tracking-[0.14em]"
+                  style={{ color: "#2f3a48cc" }}
+                >
                   {p.nome}
                 </p>
-                <p className="mt-3 text-4xl font-extrabold tracking-tight" style={{ color: "#373435" }}>
+                <p
+                  className="mt-3 text-4xl font-extrabold tracking-tight"
+                  style={{ color: "#373435" }}
+                >
                   {p.precoMensal}
                 </p>
                 <p className="text-sm font-semibold" style={{ color: "#2f3a48cc" }}>
@@ -230,15 +204,25 @@ export function Oferta() {
                   Cobrado {p.precoTotal} {p.precoTotalLabel}
                 </p>
                 {p.economia && (
-                  <p className="mt-1 text-sm font-bold" style={{ color: p.destaque ? "#379263" : "#0095C7" }}>
+                  <p
+                    className="mt-1 text-sm font-bold"
+                    style={{ color: p.destaque ? "#379263" : "#0095C7" }}
+                  >
                     {p.economia}
                   </p>
                 )}
 
                 <ul className="mt-5 space-y-2.5">
                   {p.bullets.map((b) => (
-                    <li key={b} className="flex items-start gap-2.5 text-sm" style={{ color: "#373435" }}>
-                      <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0" style={{ color: "#00A859" }} />
+                    <li
+                      key={b}
+                      className="flex items-start gap-2.5 text-sm"
+                      style={{ color: "#373435" }}
+                    >
+                      <ShieldCheck
+                        className="mt-0.5 h-4 w-4 shrink-0"
+                        style={{ color: "#00A859" }}
+                      />
                       {b}
                     </li>
                   ))}
@@ -255,7 +239,10 @@ export function Oferta() {
         </div>
 
         <Reveal delay={0.1}>
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-3 text-xs font-semibold" style={{ color: "#2f3a48cc" }}>
+          <div
+            className="mt-8 flex flex-wrap items-center justify-center gap-3 text-xs font-semibold"
+            style={{ color: "#2f3a48cc" }}
+          >
             <span className="inline-flex items-center gap-1.5">
               <Lock className="h-3.5 w-3.5" /> Compra 100% segura
             </span>
@@ -281,13 +268,19 @@ const carouselModules = import.meta.glob<{ default: string }>(
 
 const GALLERY = Object.entries(carouselModules)
   .sort(([a], [b]) => a.localeCompare(b))
-  .map(([, mod], i) => ({ src: mod.default, alt: `Tela real do aplicativo Ressignifica ${i + 1}` }));
+  .map(([, mod], i) => ({
+    src: mod.default,
+    alt: `Tela real do aplicativo Ressignifica ${i + 1}`,
+  }));
 
 export function Galeria() {
-  const autoplay = useRef(Autoplay({ delay: 3800, stopOnInteraction: false, stopOnMouseEnter: true }));
-  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, align: "center", containScroll: "trimSnaps" }, [
-    autoplay.current,
-  ]);
+  const autoplay = useRef(
+    Autoplay({ delay: 3800, stopOnInteraction: false, stopOnMouseEnter: true }),
+  );
+  const [emblaRef, emblaApi] = useEmblaCarousel(
+    { loop: true, align: "center", containScroll: "trimSnaps" },
+    [autoplay.current],
+  );
   const [selected, setSelected] = useState(0);
   const [snaps, setSnaps] = useState<number[]>([]);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
@@ -323,7 +316,10 @@ export function Galeria() {
             <div className="overflow-hidden" ref={emblaRef}>
               <div className="flex touch-pan-y">
                 {GALLERY.map((g, i) => (
-                  <div key={i} className="min-w-0 flex-[0_0_70%] px-2.5 sm:flex-[0_0_38%] lg:flex-[0_0_26%]">
+                  <div
+                    key={i}
+                    className="min-w-0 flex-[0_0_70%] px-2.5 sm:flex-[0_0_38%] lg:flex-[0_0_26%]"
+                  >
                     <button
                       onClick={() => setLightboxIndex(i)}
                       className="group block w-full overflow-hidden rounded-[26px] bg-white transition-transform hover:-translate-y-1"
@@ -370,7 +366,10 @@ export function Galeria() {
                   onClick={() => emblaApi?.scrollTo(i)}
                   aria-label={`Ir para a tela ${i + 1}`}
                   className="h-2 rounded-full transition-all"
-                  style={{ width: selected === i ? 26 : 8, background: selected === i ? "#00AFEF" : "#E2E8F0" }}
+                  style={{
+                    width: selected === i ? 26 : 8,
+                    background: selected === i ? "#00AFEF" : "#E2E8F0",
+                  }}
                 />
               ))}
             </div>
@@ -454,7 +453,11 @@ export function Depoimentos() {
                 </div>
                 <div className="mt-3 flex gap-0.5">
                   {Array.from({ length: d.nota }).map((_, k) => (
-                    <Star key={k} className="h-3.5 w-3.5" style={{ color: "#F59E0B", fill: "#F59E0B" }} />
+                    <Star
+                      key={k}
+                      className="h-3.5 w-3.5"
+                      style={{ color: "#F59E0B", fill: "#F59E0B" }}
+                    />
                   ))}
                 </div>
                 <p className="mt-3 text-sm leading-relaxed" style={{ color: "#2f3a48cc" }}>
@@ -478,11 +481,17 @@ export function Garantia() {
         <Reveal>
           <div
             className="rounded-[32px] bg-white p-8 text-center"
-            style={{ border: "1px solid #E2E8F0", boxShadow: "0 26px 55px -34px rgba(15,23,42,0.5)" }}
+            style={{
+              border: "1px solid #E2E8F0",
+              boxShadow: "0 26px 55px -34px rgba(15,23,42,0.5)",
+            }}
           >
             <div
               className="mx-auto flex h-20 w-20 items-center justify-center rounded-full"
-              style={{ background: "linear-gradient(135deg, #00AFEF 0%, #00A859 100%)", boxShadow: "0 18px 36px -18px #00AFEF88" }}
+              style={{
+                background: "linear-gradient(135deg, #00AFEF 0%, #00A859 100%)",
+                boxShadow: "0 18px 36px -18px #00AFEF88",
+              }}
             >
               <ShieldCheck className="h-9 w-9 text-white" />
             </div>
@@ -491,7 +500,8 @@ export function Garantia() {
             </p>
             <p className="mt-3 text-[15px] leading-relaxed" style={{ color: "#2f3a48cc" }}>
               Teste o Ressignifica por sete dias. Se você sentir que não é para você, basta pedir o
-              reembolso — devolvemos 100% do valor, sem perguntas e sem burocracia. O risco é todo nosso.
+              reembolso — devolvemos 100% do valor, sem perguntas e sem burocracia. O risco é todo
+              nosso.
             </p>
           </div>
         </Reveal>
@@ -504,12 +514,8 @@ export function Garantia() {
 
 const FAQS = [
   {
-    q: "Funciona para ansiedade?",
-    a: "O Ressignifica não trata transtornos, mas ajuda você a interromper o loop de pensamentos que costuma alimentar a ansiedade no dia a dia, devolvendo clareza para agir.",
-  },
-  {
     q: "Quanto tempo leva para perceber resultados?",
-    a: "A maior parte das pessoas sente o primeiro alívio já na primeira intervenção, entre 2 e 5 minutos. A mudança de produtividade costuma aparecer na primeira semana de uso.",
+    a: "Cada pessoa tem o seu ritmo. O app foi feito para ser usado no dia a dia, com a afirmação do dia e a trilha que você escolher.",
   },
   {
     q: "Preciso usar todos os dias?",
@@ -517,7 +523,7 @@ const FAQS = [
   },
   {
     q: "É terapia?",
-    a: "Não. É uma ferramenta de intervenção emocional e execução. Ela não substitui acompanhamento psicológico ou médico — pode caminhar junto com ele.",
+    a: "Não. O Ressignifica é um aplicativo de trilhas de afirmações. Ele não substitui acompanhamento psicológico, médico ou espiritual.",
   },
   {
     q: "Como recebo o acesso?",
@@ -530,13 +536,20 @@ export function FAQ() {
   return (
     <section className="py-16 sm:py-24" style={{ background: "#ebded6" }}>
       <div className="mx-auto max-w-2xl px-5">
-        <SectionTitle eyebrow="Perguntas frequentes" tone="green" title="Ainda com alguma dúvida?" />
+        <SectionTitle
+          eyebrow="Perguntas frequentes"
+          tone="green"
+          title="Ainda com alguma dúvida?"
+        />
         <div className="mt-10 space-y-3">
           {FAQS.map((f, i) => {
             const isOpen = open === i;
             return (
               <Reveal key={f.q} delay={0.04 * i}>
-                <div className="overflow-hidden rounded-2xl bg-white" style={{ border: "1px solid #E2E8F0" }}>
+                <div
+                  className="overflow-hidden rounded-2xl bg-white"
+                  style={{ border: "1px solid #E2E8F0" }}
+                >
                   <button
                     onClick={() => setOpen(isOpen ? null : i)}
                     className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
@@ -558,7 +571,10 @@ export function FAQ() {
                         exit={{ height: 0, opacity: 0 }}
                         transition={{ duration: 0.25 }}
                       >
-                        <p className="px-5 pb-5 text-sm leading-relaxed" style={{ color: "#2f3a48cc" }}>
+                        <p
+                          className="px-5 pb-5 text-sm leading-relaxed"
+                          style={{ color: "#2f3a48cc" }}
+                        >
                           {f.a}
                         </p>
                       </motion.div>
@@ -582,14 +598,17 @@ export function CTAFinal({ onCta }: { onCta: () => void }) {
       <Reveal>
         <div
           className="mx-auto max-w-3xl rounded-[32px] px-6 py-12 text-center"
-          style={{ background: "linear-gradient(135deg, #221a12 0%, #443634 100%)", boxShadow: "0 30px 70px -34px #E8732E" }}
+          style={{
+            background: "linear-gradient(135deg, #221a12 0%, #443634 100%)",
+            boxShadow: "0 30px 70px -34px #E8732E",
+          }}
         >
           <h2 className="mt-5 text-[28px] font-extrabold leading-[1.15] text-white sm:text-4xl">
             Enquanto você adia mais um dia, sua mente continua alimentando o ciclo.
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-[15px] leading-relaxed text-white/90 sm:text-lg">
-            Basta interromper esse ciclo uma única vez para começar a construir uma nova realidade. Um
-            botão. Cinco minutos. Uma vida de volta ao movimento.
+            Basta interromper esse ciclo uma única vez para começar a construir uma nova realidade.
+            Um botão. Cinco minutos. Uma vida de volta ao movimento.
           </p>
           <div className="mx-auto mt-8 max-w-sm">
             <button
@@ -599,7 +618,9 @@ export function CTAFinal({ onCta }: { onCta: () => void }) {
             >
               Quero Recuperar Minha Capacidade de Produzir
             </button>
-            <p className="mt-3 text-xs text-white/85">Acesso imediato • Garantia incondicional de 7 dias</p>
+            <p className="mt-3 text-xs text-white/85">
+              Acesso imediato • Garantia incondicional de 7 dias
+            </p>
           </div>
         </div>
       </Reveal>
@@ -611,19 +632,33 @@ export function CTAFinal({ onCta }: { onCta: () => void }) {
 
 export function Rodape() {
   return (
-    <footer className="px-5 py-10" style={{ borderTop: "1px solid #E2E8F0", background: "linear-gradient(135deg, #221a12 0%, #443634 100%)" }}>
+    <footer
+      className="px-5 py-10"
+      style={{
+        borderTop: "1px solid #E2E8F0",
+        background: "linear-gradient(135deg, #221a12 0%, #443634 100%)",
+      }}
+    >
       <div className="mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
         <p className="text-sm font-extrabold" style={{ color: "#fff" }}>
           Ressignifica
         </p>
-        <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-semibold" style={{ color: "#fffdfdcc" }}>
+        <div
+          className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-semibold"
+          style={{ color: "#fffdfdcc" }}
+        >
           <a href="/politica-de-privacidade" className="hover:opacity-70">
             Política de Privacidade
           </a>
           <a href="/termos-de-uso" className="hover:opacity-70">
             Termos de Uso
           </a>
-          <a href="https://wa.me/19991703327" target="_blank" rel="noopener noreferrer" className="hover:opacity-70">
+          <a
+            href="https://wa.me/5519992085327"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:opacity-70"
+          >
             Contato
           </a>
         </div>

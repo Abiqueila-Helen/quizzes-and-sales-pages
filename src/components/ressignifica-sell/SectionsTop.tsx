@@ -16,7 +16,6 @@ import {
   TrendingDown,
   TrendingUp,
   Trophy,
-  Video,
   Zap,
   X,
   Check,
@@ -40,20 +39,24 @@ export function Hero({ onCta }: { onCta: () => void }) {
         <div className="text-center">
           <div className="hero-logo-text">
             <span className="l1">
-              <Zap className="inline-block h-3.5 w-3.5 mr-1.5" style={{ verticalAlign: "-0.125em" }} />
-              Sistema Intervenção Emocional
+              <Zap
+                className="inline-block h-3.5 w-3.5 mr-1.5"
+                style={{ verticalAlign: "-0.125em" }}
+              />
+              Sistema Ressignifica
             </span>
           </div>
           <SectionTitle
-          eyebrow="O ciclo invisível"
-          title={
-            <>
-              Sua MENTE <br></br>não está apenas{" "}<br></br>
-              <span style={{ color: "#e8732e" }}>ROUBANDO</span> <br></br>sua PAZ.<br></br> <br></br>Ela pode estar <br></br>roubando o seu futuro{" "}<br></br>
-              <span style={{ color: "#e8732e" }}>financeiro</span>.
-            </>
-          }
-        />
+            eyebrow="O ciclo invisível"
+            title={
+              <>
+                Sua MENTE <br></br>não está apenas <br></br>
+                <span style={{ color: "#e8732e" }}>ROUBANDO</span> <br></br>sua PAZ.<br></br>{" "}
+                <br></br>Ela pode estar <br></br>roubando o seu futuro <br></br>
+                <span style={{ color: "#e8732e" }}>financeiro</span>.
+              </>
+            }
+          />
           {/* <img
             src={titulo01Img}
             alt="Sua mente não está apenas roubando sua paz. Ela pode estar roubando o seu futuro financeiro."
@@ -63,12 +66,20 @@ export function Hero({ onCta }: { onCta: () => void }) {
             className="mx-auto mt-5 max-w-xl text-[16px] leading-relaxed sm:text-lg"
             style={{ color: "#2f3a48cc" }}
           >
-            Medo, insegurança, culpa e <span style={{ color: "#443634", fontWeight: 800 }} className="text-[16px]">ESCASSEZ</span> <br></br>fazem milhares de pessoas perderem dias <br></br>inteiros de
-            produtividade. <br></br>O <span style={{ color: "#443634", fontWeight: 800 }} className="text-[16px]">Ressignifica</span> interrompe esse ciclo <br></br>em menos de 2 minutos e <br></br><span style={{ color: "#e8732e" }} className="text-[16px]">devolve sua
-            capacidade de agir.</span>
+            Medo, insegurança, culpa e{" "}
+            <span style={{ color: "#443634", fontWeight: 800 }} className="text-[16px]">
+              ESCASSEZ
+            </span>{" "}
+            <br></br>fazem milhares de pessoas perderem dias <br></br>inteiros de produtividade.{" "}
+            <br></br>O{" "}
+            <span style={{ color: "#443634", fontWeight: 800 }} className="text-[16px]">
+              Ressignifica
+            </span>{" "}
+            interrompe esse ciclo <br></br>em menos de 2 minutos e <br></br>
+            <span style={{ color: "#e8732e" }} className="text-[16px]">
+              devolve sua capacidade de agir.
+            </span>
           </p>
-
-          
         </div>
 
         {/* <div className="mx-auto mt-10 max-w-[320px] sm:max-w-[380px]">
@@ -193,8 +204,9 @@ export function CicloInvisivel() {
               Disciplina nunca foi o seu problema.
             </p>
             <p className="mt-2 text-sm leading-relaxed" style={{ color: "#2f3a48cc" }}>
-              Ninguém executa bem enquanto a mente está em modo de defesa. O que você precisa não é de
-              mais força de vontade — é de uma interrupção no momento exato em que o ciclo começa.
+              Ninguém executa bem enquanto a mente está em modo de defesa. O que você precisa não é
+              de mais força de vontade — é de uma interrupção no momento exato em que o ciclo
+              começa.
             </p>
           </div>
         </Reveal>
@@ -226,7 +238,10 @@ export function VerdadeiroProblema() {
           title={
             <>
               Não é preguiça. <br></br>É um{" "}
-              <span style={{ color: "#e8732e" }}>dia inteiro <br></br>sendo sequestrado</span>.
+              <span style={{ color: "#e8732e" }}>
+                dia inteiro <br></br>sendo sequestrado
+              </span>
+              .
             </>
           }
         />
@@ -267,9 +282,17 @@ export function VerdadeiroProblema() {
 const FLUXO = [
   { icon: HeartPulse, t: "Você identifica o sentimento", d: "Culpa, medo, escassez, insegurança." },
   { icon: Headphones, t: "O app faz a intervenção", d: "Um áudio ou vídeo de 2 a 5 minutos." },
-  { icon: Sparkles, t: "Seu estado emocional muda", d: "A atenção sai do medo e volta para a ação." },
+  {
+    icon: Sparkles,
+    t: "Seu estado emocional muda",
+    d: "A atenção sai do medo e volta para a ação.",
+  },
   { icon: Target, t: "Você executa uma microação", d: "Uma tarefa pequena, de 10 minutos." },
-  { icon: Trophy, t: "Sua autoestima aumenta", d: "O cérebro recebe evidência de que você é capaz." },
+  {
+    icon: Trophy,
+    t: "Sua autoestima aumenta",
+    d: "O cérebro recebe evidência de que você é capaz.",
+  },
   { icon: TrendingUp, t: "Você produz novamente", d: "E a produção é o que gera resultado real." },
 ];
 
@@ -282,7 +305,8 @@ export function ConhecaOApp() {
           tone="green"
           title={
             <>
-              Um botão. <span style={{ color: "#e8732e" }}>Dois minutos.</span> Um dia inteiro recuperado.
+              Um botão. <span style={{ color: "#e8732e" }}>Dois minutos.</span> Um dia inteiro
+              recuperado.
             </>
           }
           subtitle="O Ressignifica não é um app de meditação. É um sistema de redirecionamento emocional que age no momento exato em que sua mente tenta te paralisar."
@@ -291,7 +315,10 @@ export function ConhecaOApp() {
         <div className="mt-10 space-y-3">
           {FLUXO.map(({ icon: Icon, t, d }, i) => (
             <Reveal key={t} delay={0.05 * i}>
-              <div className="flex items-start gap-4 rounded-3xl bg-white p-5" style={{ border: "1px solid #E2E8F0" }}>
+              <div
+                className="flex items-start gap-4 rounded-3xl bg-white p-5"
+                style={{ border: "1px solid #E2E8F0" }}
+              >
                 <div
                   className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl"
                   style={{ background: "#00AFEF18" }}
@@ -312,13 +339,13 @@ export function ConhecaOApp() {
         </div>
 
         <Reveal delay={0.1}>
-            <div
-              className="mt-6 rounded-3xl p-6 text-center"
-              style={{ background: "#CCE7D4", border: "1px solid #B8DFC8" }}
-            >
+          <div
+            className="mt-6 rounded-3xl p-6 text-center"
+            style={{ background: "#CCE7D4", border: "1px solid #B8DFC8" }}
+          >
             <p className="text-[15px] font-extrabold" style={{ color: "#373435" }}>
-              Quanto mais você age, mais você produz. Quanto mais você produz, maiores as suas chances de
-              mudar sua vida financeira.
+              Quanto mais você age, mais você produz. Quanto mais você produz, maiores as suas
+              chances de mudar sua vida financeira.
             </p>
           </div>
         </Reveal>
@@ -330,14 +357,28 @@ export function ConhecaOApp() {
 /* ---------------------------------------------------- O que você recebe */
 
 const RECEBE = [
-  { icon: Headphones, t: "Biblioteca de áudios", d: "Intervenções de 2 a 5 minutos para cada sentimento." },
-  { icon: Video, t: "Biblioteca de vídeos", d: "Conteúdos curtos para destravar na hora." },
-  { icon: BrainCircuit, t: "Exercícios de ressignificação", d: "Reinterprete a situação e saia da paralisia." },
-  { icon: Target, t: "Microações", d: "Tarefas de 10 minutos que recolocam você em movimento." },
-  { icon: LineChart, t: "Dashboard de evolução", d: "Veja em números que você está avançando." },
-  { icon: Trophy, t: "Registro de vitórias", d: "Cada tarefa concluída vira evidência concreta." },
-  { icon: HeartPulse, t: "Check-in emocional", d: "Identifique o que está sentindo em 10 segundos." },
-  { icon: CalendarCheck, t: "Evolução diária", d: "Constância sem depender de motivação." },
+  {
+    icon: Target,
+    t: "Trilhas de afirmações",
+    d: "Escolha a trilha que combina com o momento da sua vida.",
+  },
+  { icon: Sparkles, t: "Afirmação do dia", d: "Uma afirmação para praticar todos os dias." },
+  { icon: BrainCircuit, t: "Categorias", d: "Afirmações organizadas por tema para você praticar." },
+  {
+    icon: LineChart,
+    t: "Evolução",
+    d: "Acompanhe sua sequência de dias e as afirmações praticadas.",
+  },
+  {
+    icon: CalendarCheck,
+    t: "Lembretes",
+    d: "Ajuste os lembretes para ter sua inspiração sempre à mão.",
+  },
+  {
+    icon: Trophy,
+    t: "Garantia de 7 dias",
+    d: "Se não fizer sentido para você, solicite o reembolso.",
+  },
 ];
 
 export function Recebe() {
@@ -382,10 +423,26 @@ export function Recebe() {
 /* ----------------------------------------------------------- Por que funciona */
 
 const PORQUE = [
-  { icon: Flame, t: "Não depende de motivação", d: "Motivação vai e volta. O botão está sempre lá." },
-  { icon: ListChecks, t: "Não depende de disciplina", d: "Você não precisa mudar de vida. Só apertar um botão." },
-  { icon: Zap, t: "Não depende de força de vontade", d: "O áudio faz o trabalho de redirecionar sua atenção." },
-  { icon: Clock, t: "Age no momento exato", d: "Interrompe o ciclo mental quando ele começa, não depois." },
+  {
+    icon: Flame,
+    t: "Não depende de motivação",
+    d: "Motivação vai e volta. O botão está sempre lá.",
+  },
+  {
+    icon: ListChecks,
+    t: "Não depende de disciplina",
+    d: "Você não precisa mudar de vida. Só apertar um botão.",
+  },
+  {
+    icon: Zap,
+    t: "Não depende de força de vontade",
+    d: "O áudio faz o trabalho de redirecionar sua atenção.",
+  },
+  {
+    icon: Clock,
+    t: "Age no momento exato",
+    d: "Interrompe o ciclo mental quando ele começa, não depois.",
+  },
 ];
 
 export function PorqueFunciona() {
@@ -426,24 +483,45 @@ export function PorqueFunciona() {
 
         <Reveal delay={0.1}>
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
-            <div className="rounded-3xl p-6" style={{ background: "#FEF2F2", border: "1px solid #C9524155" }}>
+            <div
+              className="rounded-3xl p-6"
+              style={{ background: "#FEF2F2", border: "1px solid #C9524155" }}
+            >
               <p className="text-sm font-extrabold" style={{ color: "#C95241" }}>
                 O jeito antigo
               </p>
               <ul className="mt-4 space-y-2.5">
-                {["Esperar a motivação chegar", "Prometer que amanhã começa", "Se cobrar mais", "Se culpar à noite"].map((x) => (
-                  <li key={x} className="flex items-start gap-2 text-sm" style={{ color: "#9B2C2C" }}>
+                {[
+                  "Esperar a motivação chegar",
+                  "Prometer que amanhã começa",
+                  "Se cobrar mais",
+                  "Se culpar à noite",
+                ].map((x) => (
+                  <li
+                    key={x}
+                    className="flex items-start gap-2 text-sm"
+                    style={{ color: "#9B2C2C" }}
+                  >
                     <X className="mt-0.5 h-4 w-4 shrink-0" style={{ color: "#C95241" }} /> {x}
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="rounded-3xl p-6 text-white" style={{ background: "linear-gradient(135deg, #00A859 0%, #379263 100%)", border: "1px solid #00A85944" }}>
-              <p className="text-sm font-extrabold">
-                Com o Ressignifica
-              </p>
+            <div
+              className="rounded-3xl p-6 text-white"
+              style={{
+                background: "linear-gradient(135deg, #00A859 0%, #379263 100%)",
+                border: "1px solid #00A85944",
+              }}
+            >
+              <p className="text-sm font-extrabold">Com o Ressignifica</p>
               <ul className="mt-4 space-y-2.5">
-                {["Apertar o botão quando travar", "Ouvir 2 a 5 minutos", "Executar uma microação", "Registrar a vitória"].map((x) => (
+                {[
+                  "Apertar o botão quando travar",
+                  "Ouvir 2 a 5 minutos",
+                  "Executar uma microação",
+                  "Registrar a vitória",
+                ].map((x) => (
                   <li key={x} className="flex items-start gap-2 text-sm text-white">
                     <Check className="mt-0.5 h-4 w-4 shrink-0" style={{ color: "#FFCC29" }} /> {x}
                   </li>
@@ -460,7 +538,13 @@ export function PorqueFunciona() {
 /* ---------------------------------------------------------- Transformação */
 
 export function Transformacao() {
-  const antes = ["Paralisa", "Procrastina", "Perde oportunidades", "Perde dinheiro", "Autoestima baixa"];
+  const antes = [
+    "Paralisa",
+    "Procrastina",
+    "Perde oportunidades",
+    "Perde dinheiro",
+    "Autoestima baixa",
+  ];
   const depois = ["Age", "Executa", "Produz", "Recupera a autoestima", "Volta a gerar resultados"];
 
   return (
@@ -471,7 +555,8 @@ export function Transformacao() {
           tone="green"
           title={
             <>
-              De travado para <br></br><span style={{ color: "#e8732e" }}>em movimento</span>.
+              De travado para <br></br>
+              <span style={{ color: "#e8732e" }}>em movimento</span>.
             </>
           }
         />
@@ -489,13 +574,20 @@ export function Transformacao() {
 
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           <Reveal>
-            <div className="h-full rounded-3xl bg-white p-6" style={{ border: "1px solid #E2E8F0" }}>
+            <div
+              className="h-full rounded-3xl bg-white p-6"
+              style={{ border: "1px solid #E2E8F0" }}
+            >
               <span className="inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-slate-500">
                 <TrendingDown className="h-3.5 w-3.5" /> Antes
               </span>
               <ul className="mt-5 space-y-3">
                 {antes.map((x) => (
-                  <li key={x} className="flex items-center gap-3 text-[15px]" style={{ color: "#2f3a48cc" }}>
+                  <li
+                    key={x}
+                    className="flex items-center gap-3 text-[15px]"
+                    style={{ color: "#2f3a48cc" }}
+                  >
                     <span className="h-1.5 w-1.5 rounded-full bg-slate-300" /> {x}
                   </li>
                 ))}
@@ -505,14 +597,20 @@ export function Transformacao() {
           <Reveal delay={0.08}>
             <div
               className="h-full rounded-3xl p-6"
-              style={{ background: "linear-gradient(135deg, #00A859 0%, #379263 100%)", boxShadow: "0 24px 50px -28px #00A85988" }}
+              style={{
+                background: "linear-gradient(135deg, #00A859 0%, #379263 100%)",
+                boxShadow: "0 24px 50px -28px #00A85988",
+              }}
             >
               <span className="inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-white">
                 <TrendingUp className="h-3.5 w-3.5" /> Depois
               </span>
               <ul className="mt-5 space-y-3">
                 {depois.map((x) => (
-                  <li key={x} className="flex items-center gap-3 text-[15px] font-semibold text-white">
+                  <li
+                    key={x}
+                    className="flex items-center gap-3 text-[15px] font-semibold text-white"
+                  >
                     <BadgeCheck className="h-4 w-4 shrink-0" style={{ color: "#FFCC29" }} /> {x}
                   </li>
                 ))}

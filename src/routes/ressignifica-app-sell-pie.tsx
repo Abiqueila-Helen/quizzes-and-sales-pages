@@ -3,7 +3,7 @@ import RessignificaAppSellPiePage from "@/pages/RessignificaAppSellPiePage";
 
 const TITLE = "Ressignifica | Cultive o amor-próprio todos os dias";
 const DESC =
-  "Afirmações, temas e lembretes para fortalecer o amor-próprio, alimentar a autoconfiança e manifestar seus desejos. Planos a partir de R$ 3,99 por mês.";
+  "Trilhas de afirmações, evolução diária e lembretes para cultivar o amor-próprio e ressignificar crenças. Planos a partir de R$ 3,99 por mês.";
 const URL = "https://quizzes-and-sales-pages.lovable.app/ressignifica-app-sell-pie";
 
 export const Route = createFileRoute("/ressignifica-app-sell-pie")({

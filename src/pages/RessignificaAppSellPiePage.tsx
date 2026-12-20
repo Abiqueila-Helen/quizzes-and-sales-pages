@@ -1,14 +1,31 @@
 import { useCallback, useEffect, Suspense, lazy } from "react";
 
 // Lazy load all components for better initial performance
-const Hero = lazy(() => import("@/components/figtree-pie/Sections").then(m => ({ default: m.Hero })));
-const Afirmacoes = lazy(() => import("@/components/figtree-pie/Sections").then(m => ({ default: m.Afirmacoes })));
-const Conquista = lazy(() => import("@/components/figtree-pie/Sections").then(m => ({ default: m.Conquista })));
-const Temas = lazy(() => import("@/components/figtree-pie/Sections").then(m => ({ default: m.Temas })));
-const Beneficios = lazy(() => import("@/components/figtree-pie/Sections").then(m => ({ default: m.Beneficios })));
+const Hero = lazy(() =>
+  import("@/components/figtree-pie/Sections").then((m) => ({ default: m.Hero })),
+);
+const Afirmacoes = lazy(() =>
+  import("@/components/figtree-pie/Sections").then((m) => ({ default: m.Afirmacoes })),
+);
+const Conquista = lazy(() =>
+  import("@/components/figtree-pie/Sections").then((m) => ({ default: m.Conquista })),
+);
+const Evolucao = lazy(() =>
+  import("@/components/figtree-pie/Sections").then((m) => ({ default: m.Evolucao })),
+);
+const Lembretes = lazy(() =>
+  import("@/components/figtree-pie/Sections").then((m) => ({ default: m.Lembretes })),
+);
+const Beneficios = lazy(() =>
+  import("@/components/figtree-pie/Sections").then((m) => ({ default: m.Beneficios })),
+);
 const Depoimentos = lazy(() => import("@/components/figtree-pie/Sections").then(m => ({ default: m.Depoimentos })));
-const Oferta = lazy(() => import("@/components/figtree-pie/Sections").then(m => ({ default: m.Oferta })));
-const Rodape = lazy(() => import("@/components/figtree-pie/Sections").then(m => ({ default: m.Rodape })));
+const Oferta = lazy(() =>
+  import("@/components/figtree-pie/Sections").then((m) => ({ default: m.Oferta })),
+);
+const Rodape = lazy(() =>
+  import("@/components/figtree-pie/Sections").then((m) => ({ default: m.Rodape })),
+);
 
 import { FIG, SANS } from "@/components/figtree-pie/theme";
 
@@ -32,8 +49,12 @@ export default function RessignificaAppSellPiePage() {
     document.head.appendChild(script2);
 
     return () => {
-      try { document.head.removeChild(script1); } catch {}
-      try { document.head.removeChild(script2); } catch {}
+      try {
+        document.head.removeChild(script1);
+      } catch {}
+      try {
+        document.head.removeChild(script2);
+      } catch {}
     };
   }, []);
 
@@ -50,7 +71,10 @@ export default function RessignificaAppSellPiePage() {
         <Conquista />
       </Suspense>
       <Suspense fallback={<SectionFallback />}>
-        <Temas />
+        <Evolucao />
+      </Suspense>
+      <Suspense fallback={<SectionFallback />}>
+        <Lembretes />
       </Suspense>
       <Suspense fallback={<SectionFallback />}>
         <Beneficios />

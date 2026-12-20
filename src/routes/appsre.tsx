@@ -4,16 +4,22 @@ import AppsrePage from "@/pages/AppsrePage";
 export const Route = createFileRoute("/appsre")({
   head: () => ({
     meta: [
-      { title: "Ressignifica | App de Intervenção Emocional" },
-      { name: "description", content: "Interrompa o loop dos pensamentos negativos em menos de 5 minutos. O app de intervenção emocional para recuperar seu foco e voltar a agir." },
-      { property: "og:title", content: "Ressignifica | App de Intervenção Emocional" },
-      { property: "og:description", content: "Interrompa o loop dos pensamentos negativos em menos de 5 minutos." },
+      { title: "Ressignifica | Cultive o amor-próprio todos os dias" },
+      {
+        name: "description",
+        content:
+          "Trilhas de afirmações para ressignificar crenças, com afirmação do dia, evolução e lembretes. Planos a partir de R$ 3,99 por mês.",
+      },
+      { property: "og:title", content: "Ressignifica | Cultive o amor-próprio todos os dias" },
+      {
+        property: "og:description",
+        content:
+          "Trilhas de afirmações para ressignificar crenças, com afirmação do dia, evolução e lembretes.",
+      },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://ressignifica.app/appsre" },
     ],
-    links: [
-      { rel: "canonical", href: "https://ressignifica.app/appsre" },
-    ],
+    links: [{ rel: "canonical", href: "https://ressignifica.app/appsre" }],
   }),
   component: AppsrePage,
 });

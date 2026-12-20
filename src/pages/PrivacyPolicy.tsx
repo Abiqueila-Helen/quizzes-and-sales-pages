@@ -13,20 +13,17 @@ export default function PrivacyPolicy() {
                 ← Voltar
               </Button>
             </Link>
-            <h1 className="text-h1 text-foreground mb-4">
-              Política de Privacidade
-            </h1>
-            <p className="text-muted-foreground">
-              Última atualização: 15 de março de 2026
-            </p>
+            <h1 className="text-h1 text-foreground mb-4">Política de Privacidade</h1>
+            <p className="text-muted-foreground">Última atualização: 15 de março de 2026</p>
           </div>
 
           <div className="space-y-6 text-foreground">
             <section>
               <h2 className="text-h3 mb-3">1. Introdução</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Esta Política de Privacidade descreve como coletamos, usamos e protegemos suas informações pessoais
-                quando você utiliza nossa plataforma. Estamos comprometidos com a transparência e a proteção dos seus dados.
+                Esta Política de Privacidade descreve como coletamos, usamos e protegemos suas
+                informações pessoais quando você utiliza nossa plataforma. Estamos comprometidos com
+                a transparência e a proteção dos seus dados.
               </p>
             </section>
 
@@ -61,17 +58,18 @@ export default function PrivacyPolicy() {
               <h2 className="text-h3 mb-3">4. Compartilhamento de Dados</h2>
               <p className="text-muted-foreground leading-relaxed">
                 Não vendemos, alugamos ou compartilhamos suas informações pessoais com terceiros,
-                exceto quando necessário para fornecer o serviço (processadores de pagamento, provedores de hospedagem)
-                ou quando exigido por lei.
+                exceto quando necessário para fornecer o serviço (processadores de pagamento,
+                provedores de hospedagem) ou quando exigido por lei.
               </p>
             </section>
 
             <section>
               <h2 className="text-h3 mb-3">5. Proteção de Dados</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Implementamos medidas de segurança técnicas e organizacionais para proteger suas informações contra
-                acesso não autorizado, alteração, divulgação ou destruição. Utilizamos criptografia SSL/TLS
-                para transmissão de dados e armazenamento seguro em servidores protegidos.
+                Implementamos medidas de segurança técnicas e organizacionais para proteger suas
+                informações contra acesso não autorizado, alteração, divulgação ou destruição.
+                Utilizamos criptografia SSL/TLS para transmissão de dados e armazenamento seguro em
+                servidores protegidos.
               </p>
             </section>
 
@@ -93,8 +91,8 @@ export default function PrivacyPolicy() {
             <section>
               <h2 className="text-h3 mb-3">7. Cookies e Tecnologias Semelhantes</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Utilizamos cookies e tecnologias semelhantes para melhorar sua experiência,
-                analisar o uso da plataforma e personalizar conteúdo. Você pode controlar o uso de cookies
+                Utilizamos cookies e tecnologias semelhantes para melhorar sua experiência, analisar
+                o uso da plataforma e personalizar conteúdo. Você pode controlar o uso de cookies
                 nas configurações do seu navegador.
               </p>
             </section>
@@ -102,33 +100,34 @@ export default function PrivacyPolicy() {
             <section>
               <h2 className="text-h3 mb-3">8. Retenção de Dados</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Mantemos suas informações pessoais apenas pelo tempo necessário para cumprir as finalidades
-                para as quais foram coletadas, incluindo obrigações legais. Quando não precisarmos mais
-                dos seus dados, eles serão excluídos de forma segura.
+                Mantemos suas informações pessoais apenas pelo tempo necessário para cumprir as
+                finalidades para as quais foram coletadas, incluindo obrigações legais. Quando não
+                precisarmos mais dos seus dados, eles serão excluídos de forma segura.
               </p>
             </section>
 
             <section>
               <h2 className="text-h3 mb-3">9. Alterações na Política</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Podemos atualizar esta Política de Privacidade periodicamente. Notificaremos você sobre
-                mudanças significativas por email ou através da plataforma. O uso continuado dos serviços
-                após as alterações constituirá aceitação da nova política.
+                Podemos atualizar esta Política de Privacidade periodicamente. Notificaremos você
+                sobre mudanças significativas por email ou através da plataforma. O uso continuado
+                dos serviços após as alterações constituirá aceitação da nova política.
               </p>
             </section>
 
             <section>
               <h2 className="text-h3 mb-3">10. Contato</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Se você tiver dúvidas sobre esta Política de Privacidade ou quiser exercer seus direitos,
-                entre em contato conosco pelo email: contato@insightagency-ia.com
+                Se você tiver dúvidas sobre esta Política de Privacidade ou quiser exercer seus
+                direitos, entre em contato conosco pelo WhatsApp +55 (19) 99208-5327
               </p>
             </section>
           </div>
 
           <div className="mt-8 pt-6 border-t">
             <p className="text-sm text-muted-foreground text-center">
-              Ao utilizar nossa plataforma, você confirma que leu, compreendeu e aceitou esta política de privacidade.
+              Ao utilizar nossa plataforma, você confirma que leu, compreendeu e aceitou esta
+              política de privacidade.
             </p>
           </div>
         </Card>
